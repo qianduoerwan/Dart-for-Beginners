@@ -10,6 +10,7 @@ This tutorial introduces Dart step by step, beginning with its history and devel
 - [Chapter 2 - Data Types and Naming Conventions](Chapter%202%20-%20Data%20Types%20and%20Naming%20Conventions.md)
 - [Chapter 3 - Control Flow](Chapter%203%20-%20Control%20Flow.md)
 - [Chapter 4 - Functions](Chapter%204%20-%20Functions.md)
+- [Chapter 5 - Classes and Inheritance](Chapter%205%20-%20Classes%20and%20Inheritance.md)
 
 ## Example Code
 
@@ -17,6 +18,7 @@ This tutorial introduces Dart step by step, beginning with its history and devel
 - Chapter 2 - Data Types and Naming Conventions - [data_types.dart](Chapter%202%20-%20data_types.dart)
 - Chapter 3 - Control Flow - [control_flow.dart](Chapter%203%20-%20control_flow.dart)
 - Chapter 4 - Functions - [functions.dart](Chapter%204%20-%20functions.dart)
+- Chapter 5 - Classes and Inheritance - [classes_inheritance.dart](Chapter%205%20-%20classes_inheritance.dart)
 
 ## Getting Started
 
